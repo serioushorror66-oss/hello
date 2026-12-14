@@ -3,7 +3,7 @@
   "name": "hello",
   "createdAt": "2026-12-14T01:55:27.572Z",
   "filename": "d7518cb0-b639-4683-95a0-7fe33454e49e.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "492ca162-3070-4e0c-8fdc-e65a961bebec",
@@ -15,6 +15,18 @@
       "parent_message_id": null,
       "created_at": "2026-12-14T02:57:14.718Z",
       "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "5b15eb82-99ca-488f-be8c-995c0ac591b8",
+      "role": "agent",
+      "content": "It looks like your message was cut off (`i`). What would you like me to help you with?",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "492ca162-3070-4e0c-8fdc-e65a961bebec",
+      "created_at": "2026-12-14T02:57:19.697Z",
+      "sender": "macOS",
       "is_cancelled": false
     }
   ]
