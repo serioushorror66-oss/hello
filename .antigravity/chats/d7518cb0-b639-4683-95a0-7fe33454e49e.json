@@ -28,6 +28,30 @@
       "created_at": "2026-12-14T02:57:19.697Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "3b7cfed4-9412-428c-bb0a-668ed0360a36",
+      "role": "user",
+      "content": "go to file manager downloads ricks-clips-kit-zip install in antgravity",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-16T18:52:00.983Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "e82c0a28-ec0c-4b62-9f16-d48e851f9464",
+      "role": "agent",
+      "content": "error: Your current account is not eligible for Gemini Code Assist for individuals because it is not currently available in your location.\nAGY_ERROR: {\"short_error\":\"PERMISSION_DENIED (code 403): Your current account is not eligible for Gemini Code Assist for individuals because it is not currently available in your location.\",\"status\":\"PERMISSION_DENIED\",\"error_code\":403,\"code_kind\":\"http\",\"retryable\":false,\"error_id\":\"bf4ccfca-161b-425d-90f7-7d71242738dd-1-1008\"}\nYour current account is not eligible for Gemini Code Assist for individuals because it is not currently available in your location.",
+      "status": "error",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "3b7cfed4-9412-428c-bb0a-668ed0360a36",
+      "created_at": "2026-12-16T18:52:04.332Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
